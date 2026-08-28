@@ -79,13 +79,13 @@ Source: `sysinfo` (cross-platform), plus a per-platform module enumerator.
 {
   "pid": 11519,
   "parent_pid": 4611,
-  "name": "claude",
-  "cmdline": ["claude", "--resume"],
-  "exe": "/usr/lib/node_modules/claude/bin/claude",
+  "name": "sshd",
+  "cmdline": ["sshd: analyst [priv]"],
+  "exe": "/usr/sbin/sshd",
   "exe_sha256": "9b1c…4f2a",
-  "user": "analyst",
+  "user": "root",
   "start_time": 1787846420,
-  "cwd": "/home/analyst/case-4471",
+  "cwd": "/",
   "loaded_modules": ["/usr/lib/libc.so.6", "/usr/lib/libssl.so.3"]
 }
 ```
@@ -144,7 +144,7 @@ Linux, the IP Helper tables on Windows. IPv4 and IPv6, TCP and UDP.
   "remote_port": 443,
   "state": "ESTABLISHED",
   "pids": [11519],
-  "process_name": "claude"
+  "process_name": "sshd"
 }
 ```
 
