@@ -14,6 +14,7 @@
 - [12 · Troubleshooting](12-Troubleshooting)
 - [13 · FAQ](13-FAQ)
 - [14 · Secure Erasure](14-Secure-Erasure)
+- [15 · File Recovery](15-File-Recovery)
 
 ---
 
